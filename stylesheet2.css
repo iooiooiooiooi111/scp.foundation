@@ -1,0 +1,71 @@
+body {
+    background-color: rgb(255, 250, 244) ;
+    margin-right: 60px;
+    margin-bottom: 120px;
+    overflow: auto;
+    margin: auto;
+}
+
+h1 {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    overflow: auto;
+}
+
+h2 {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    overflow: auto;
+}
+
+h3 {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    overflow: auto;
+    background-color: rgb(207, 202, 192) ;
+}
+
+.responsive { /* for image scaling on other devices */
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 60%;
+    height: auto;
+}
+
+p {
+    padding-left: 5px;
+}
+
+a{ /* decorations for links */
+    font-size: 40px;
+    background-color:black ; padding-left: 10px; padding-right: 10px;
+    border-radius: 15px;
+    color: rgb(252, 117, 64);
+    text-decoration: none;
+    max-width: max-content;
+    max-height: max-content;
+    margin: auto; 
+    justify-content: center;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a:hover { /* responsive effects when cursor hovers on links */
+    font-size: 50px;
+    color: rgb(226, 73, 26); 
+    animation-duration: 0.5s; /* tells the animation its duration*/
+    animation-name: Myanimation; /* links my animation to this a:hover */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@keyframes Myanimation {
+    from {font-size: 40px;} /* lets me set up animation  */
+    to {font-size: 50px;}
+}

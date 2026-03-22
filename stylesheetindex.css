@@ -1,0 +1,78 @@
+h1 {
+    font-size: 64px;
+    justify-content: center;
+    text-align: center;
+    overflow: auto;
+    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(230, 226, 215);
+    border-radius: 40px;
+}
+
+p {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    overflow: auto;
+    padding-top: 20px;
+}
+
+a{ /* decorations for links */
+    font-size: 60px;
+    background-color:black ; padding-left: 10px; padding-right: 10px;
+    border-radius: 15px;
+    color: rgb(252, 117, 64);
+    text-decoration: none;
+    max-width: max-content;
+    max-height: max-content;
+    margin: auto; 
+}
+
+a:hover { /* responsive effects when cursor hovers on links */
+    font-size: 70px; 
+    color: rgb(226, 73, 26); 
+    animation-name: Myanimation; /* links my animation to this a:hover */
+    animation-duration: 0.5s; /* adds a duration to my animation */
+}
+
+@keyframes Myanimation {
+    from {font-size: 60px;} /* lets me set up animation  */
+    to {font-size: 70px;}
+}
+
+body {
+    background-repeat: no-repeat, repeat;
+    background-size: cover;
+    background-position: center;
+    background-image:linear-gradient(rgb(231, 219, 208) 30%, black 70%);
+    margin: 30%;
+    opacity: 75%;
+    margin-top: auto; padding-top: 15px;
+    block-size: auto;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto; 
+    background-color: black; /* probably doesn't need the image might remove it */
+}
+
+.display {
+    font-size: 70px;
+    color: rgb(226, 73, 26);
+    font-size: 60px;
+    background-color:black ; padding-left: 10px; padding-right: 10px;
+    border-radius: 15px;
+    color: rgb(252, 117, 64);
+    text-decoration: none;
+
+}
+
+.imgdisplay {
+    background-image: url(https://st2.depositphotos.com/1006233/5946/i/450/depositphotos_59467647-stock-photo-dark-corridor.jpg); opacity: 80%;
+    background-repeat: no-repeat, repeat;
+    background-size: cover;
+    background-position: center;
+    margin: auto;
+    block-size: auto;
+
+}
